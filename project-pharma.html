@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: Pharma S/4HANA Conversion | BPA Advisory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .case-header {
+            padding: 12rem 0 6rem;
+            background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.1), transparent 50%);
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-mid);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 3rem;
+            transition: var(--transition);
+        }
+
+        .back-btn:hover {
+            color: var(--accent);
+        }
+
+        .case-title {
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+            line-height: 1.1;
+        }
+
+        .case-meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+            padding: 2.5rem;
+            background: var(--bg-card);
+            border-radius: 20px;
+            border: 1px solid var(--glass-border);
+        }
+
+        .meta-item span {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--text-low);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .meta-item p {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-high);
+        }
+
+        .case-body {
+            padding: 6rem 0;
+        }
+
+        .case-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .case-content h2 {
+            font-size: 2rem;
+            margin: 3rem 0 1.5rem;
+            color: var(--accent);
+        }
+
+        .case-content p {
+            font-size: 1.1rem;
+            color: var(--text-mid);
+            margin-bottom: 1.5rem;
+        }
+
+        .case-content ul {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .case-content li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-mid);
+        }
+
+        .case-content li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+        .impact-box {
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), transparent);
+            padding: 3rem;
+            border-radius: 24px;
+            border: 1px solid var(--glass-border);
+            margin-top: 4rem;
+        }
+
+        .impact-highlight {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <div class="container">
+            <div class="logo">BPA<span>Advisory</span></div>
+            <a href="index.html" class="btn-secondary">Main Profile</a>
+        </div>
+    </nav>
+
+    <header class="case-header">
+        <div class="container">
+            <a href="index.html#projects" class="back-btn"><i class="fas fa-chevron-left"></i> Back to Projects</a>
+            <span class="sub-title">Pharmaceutical Case Study</span>
+            <h1 class="case-title">Complex 7TB Database Conversion to S/4HANA</h1>
+
+            <div class="case-meta-grid">
+                <div class="meta-item"><span>Client</span>
+                    <p>Global Pharmaceutical Leader (India)</p>
+                </div>
+                <div class="meta-item"><span>Database</span>
+                    <p>7TB HANA</p>
+                </div>
+                <div class="meta-item"><span>Solution</span>
+                    <p>S/4HANA (Brownfield)</p>
+                </div>
+                <div class="meta-item"><span>Improvement</span>
+                    <p>40% Benchmarking Gain</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="case-body">
+        <div class="container">
+            <div class="case-content">
+                <h2>The Challenge</h2>
+                <p>The client needed to modernize their core ERP to S/4HANA to support advanced digital supply chain and
+                    commercial functions. With a 7TB database, the risk of extended business downtime was a critical
+                    concern for their 24/7 manufacturing operations.</p>
+
+                <h2>Architectural Strategy</h2>
+                <p>Orchestrated the ECC, SCM, and SRM transformation to **Suite on HANA** and eventually **S/4HANA**
+                    with integrated <strong>Live Cache</strong>. Key execution points included:</p>
+                <ul>
+                    <li>Deep-dive performance tuning and managed Proof of Concepts (POCs) for downtime optimization.
+                    </li>
+                    <li>Utilized API-first extension strategies via <strong>SAP BTP</strong> to maintain "Clean Core"
+                        principles.</li>
+                    <li>Architecture-led project governance to ensure alignment across multiple global regions.</li>
+                </ul>
+
+                <div class="impact-box">
+                    <span class="impact-highlight">51-Hour Cutover</span>
+                    <p>Achieved for a 7TB database environment, representing a 40% improvement over initial baseline
+                        estimates and ensuring minimal disruption to the supply chain.</p>
+                </div>
+
+                <h2>Technical Success</h2>
+                <ul>
+                    <li>Recognized with a Business Excellence Award for successful delivery under complex constraints.
+                    </li>
+                    <li>Integration of AI-led insights (SAP Build, Joule) into the new core to improve process
+                        automation.</li>
+                    <li>Significant reduction in custom code footprint during the transformation.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer style="padding: 4rem 0; text-align: center; border-top: 1px solid var(--glass-border);">
+        <p>&copy; 2026 Bhushan Prakash Agarwale. Confidential Advisory Case Study.</p>
+    </footer>
+</body>
+
+</html>
